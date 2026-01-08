@@ -1,0 +1,7 @@
+{
+  "name": "TenantGuard",
+  "description": "Empowering renters with transparency. Aggregate apartment listings with rent stabilization data, building violations, and environmental risk assessments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
